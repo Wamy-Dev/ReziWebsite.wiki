@@ -10,7 +10,7 @@ Current Release Pages:
 
 ***
 
-Beta Release Pages
+Beta Release Pages:
 * [How to use (Beta Public Release)](https://github.com/Wamy-Dev/ReziWebsite/wiki/How-to-use-(Beta-Public-Release))
 * [All Links Available (Beta Public Release)](https://github.com/Wamy-Dev/ReziWebsite/wiki/All-Links-available-(Beta-Public-Release))
 
