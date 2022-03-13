@@ -3,9 +3,9 @@ Please select a page!
 
 ***
 
-Current Release Pages:
-* [How to use (Beta Public Release)](https://github.com/Wamy-Dev/ReziWebsite/wiki/How-to-use-(Beta-Public-Release))
-* [All Links Available (Beta Public Release)](https://github.com/Wamy-Dev/ReziWebsite/wiki/All-Links-available-(Beta-Public-Release))
+Current Release Pages (Alpha Public Release):
+* [How to use (Alpha Public Release)](https://github.com/Wamy-Dev/ReziWebsite/wiki/How-to-use-(Rezi.one)-the-alpha-public-release)
+* [All Links Available](https://github.com/Wamy-Dev/ReziWebsite/wiki/All-Links-available)
 
 
 ***
