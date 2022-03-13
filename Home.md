@@ -11,7 +11,7 @@ Current Release Pages (Alpha Public Release):
 ***
 
 Beta Release Pages:
-* [How to use (Beta Public Release)](https://github.com/Wamy-Dev/ReziWebsite/wiki/How-to-use-(Beta-Public-Release))
+* [How to use (Beta Public Release)](https://github.com/Wamy-Dev/ReziWebsite/wiki/How-to-use-(Old.Rezi.one)-the-beta-release-of-Rezi.one)
 * [Source Code](https://github.com/Wamy-Dev/ReziWebsite) (Not available yet!)
 
 ***
