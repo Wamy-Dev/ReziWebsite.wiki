@@ -1,19 +1,7 @@
-Currently 1/9/2022, there are a lot of links available. To report a broken link please make an issue [here](https://github.com/Wamy-Dev/ReziWebsite/issues). Eventually there will be more and on the site, there will be a page with all the sources listed, but for the Beta Public Release, here they are:
+1/9/2022, there are a lot of links available. To report a broken link please make an issue [here](https://github.com/Wamy-Dev/ReziWebsite/issues).
+3/11/2022, the links between both sites are synced so all are the same.
 
-If you want to search (Just CTRL+F or COMMAND+F) through systems by ID:
-* For PC: 369452
-* For SWITCH: 105518
-* FOR PS1: 113629
-* FOR PS2: 318915
-* FOR PS3: 376135
-* FOR PS4 (might remove idk): 539824
-* FOR OGXBOX: 467802
-* FOR XBOX360: 930181
-* FOR WII: 745090
-* FOR MAME: 143534
-* FOR FULLROMSETS: 123412
-
-If you want to search (Just CTRL+F or COMMAND+F) through systems by domain (Some may repeat, sorry, will be fixed in Alpha Public Release):
+If you want to search (Just CTRL+F or COMMAND+F) through systems by domain. This only works on [old.rezi.one](https://old.rezi.one). Just search for the game you want specifically on [rezi.one](https://rezi.one).
 * PC-1: https://fitgirl-repacks.site/
 * PC-2: https://gog-games.com/
 * PC-3: https://masquerade.site/
