@@ -1,5 +1,6 @@
-1/9/2022, there are a lot of links available. To report a broken link please make an issue [here](https://github.com/Wamy-Dev/ReziWebsite/issues).
-3/11/2022, the links between both sites are synced so all are the same.
+1/9/2022, all sites are now listed. To report a broken link please make an issue [here](https://github.com/Wamy-Dev/ReziWebsite/issues).
+
+3/11/2022, the links between both sites are synced so all are the same. To report a broken link please make an issue [here](https://github.com/Wamy-Dev/ReziWebsite/issues).
 
 If you want to search (Just CTRL+F or COMMAND+F) through systems by domain. This only works on [old.rezi.one](https://old.rezi.one). Just search for the game you want specifically on [rezi.one](https://rezi.one).
 * PC-1: https://fitgirl-repacks.site/
