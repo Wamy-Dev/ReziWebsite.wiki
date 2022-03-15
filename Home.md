@@ -17,5 +17,5 @@ Beta Release Pages | Released 1/9/2022:
 
 Alpha Release Pages | Released 3/11/2022:
 * [How to use (Alpha Public Release)](https://github.com/Wamy-Dev/ReziWebsite/wiki/How-to-use-(Rezi.one)-the-alpha-public-release)
-* [Source Code](https://github.com/Wamy-Dev/ReziWebsite)
+* [Source Code](https://github.com/Wamy-Dev/ReziWebsite/wiki/Source-Code-Explaination)
 
