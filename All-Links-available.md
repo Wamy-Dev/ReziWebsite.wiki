@@ -2,7 +2,7 @@
 
 3/11/2022, the links between both the site and the bot are synced so all are the same. To report a broken link please make an issue [here](https://github.com/Wamy-Dev/ReziWebsite/issues).
 
-If you want to search (Just CTRL+F or COMMAND+F) through systems by domain. This only works on [old.rezi.one](https://old.rezi.one). Just search for the game you want specifically on [rezi.one](https://rezi.one). I make all the links available to the community to show transparency and as a show of safety.
+If you want to search (Just CTRL+F or COMMAND+F) through systems by domain. This only works on [old.rezi.one](https://old.rezi.one). Otherwise, just search for the game you want specifically on [rezi.one](https://rezi.one). I make all the links available to the community to show transparency and as a show of safety.
 
 * https://fitgirl-repacks.site/all-my-repacks-a-z/
 * https://gog-games.com/search/all/1/title/asc/any/
