@@ -11,7 +11,7 @@ Current Release Pages | Alpha Public Release:
 ***
 
 Beta Release Pages | Released 1/9/2022:
-* [How to use (Beta Public Release)](https://github.com/Wamy-Dev/ReziWebsite/wiki/How-to-use-(Old.Rezi.one)-the-beta-release-of-Rezi.one)
+* [How to use (Beta Public Release) DEPRECATED](https://github.com/Wamy-Dev/ReziWebsite/wiki/How-to-use-(Old.Rezi.one)-the-beta-release-of-Rezi.one)
 
 ***
 
